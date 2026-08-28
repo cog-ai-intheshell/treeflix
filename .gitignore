@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.venv/
+venv/
+*.tmp
+*.log
+
+# Données de jeu locales, recréées automatiquement au démarrage
+data/users/*/results.json
